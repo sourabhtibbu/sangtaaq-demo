@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sangtaaq | Architecture and luxury interiors in Hyderabad</title>
+<meta name="description" content="Sangtaaq designs houses and interiors in Hyderabad around light, stone and lime plaster. See the projects and book a consultation.">
+<link rel="canonical" href="https://sourabhtibbu.github.io/sangtaaq-demo/">
+<meta property="og:url" content="https://sourabhtibbu.github.io/sangtaaq-demo/">
+<meta property="og:image" content="https://sourabhtibbu.github.io/sangtaaq-demo/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A pale living room at sunrise with an arched wall niche, two aubergine velvet chairs and a curved cream sofa">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sangtaaq">
+<meta property="og:title" content="Sangtaaq | Architecture and luxury interiors in Hyderabad">
+<meta property="og:description" content="Sangtaaq designs houses and interiors in Hyderabad around light, stone and lime plaster. See the projects and book a consultation.">
+<meta name="theme-color" content="#edeae8">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D&#39;http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg&#39;%20viewBox%3D&#39;0%200%2032%2032&#39;%3E%3Crect%20width%3D&#39;32&#39;%20height%3D&#39;32&#39;%20fill%3D&#39;%23471b2d&#39;%2F%3E%3Cpath%20d%3D&#39;M9%2027V14a7%207%200%200%201%2014%200v13z&#39;%20fill%3D&#39;%23f8f3f1&#39;%2F%3E%3C%2Fsvg%3E">
+<link rel="preload" as="font" type="font/woff2" href="assets/ysabeau.woff2" crossorigin>
+<link rel="preload" as="image" href="assets/day-tall.webp" media="(max-aspect-ratio:4/5)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/day.webp" media="not all and (max-aspect-ratio:4/5)" fetchpriority="high">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Sangtaaq","description":"Sangtaaq designs houses and interiors in Hyderabad around light, stone and lime plaster. See the projects and book a consultation.","url":"https://sourabhtibbu.github.io/sangtaaq-demo/"}</script>
+<style>
+@font-face{font-family:Ysabeau;src:url(assets/ysabeau.woff2) format('woff2');font-weight:1 1000;font-display:swap}
+:root{--bg:#edeae8;--surface:#f8f6f5;--ink:#242124;--muted:#645b59;--line:#c4bab5;--accent:#471b2d;--on-accent:#f8f3f1;--dark:#242124;--on-dark:#ece6e2;
+--pad:clamp(20px,4vw,64px);--gap:clamp(96px,14vw,208px);--bar:72px;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:420 clamp(1.125rem,.35vw + 1.02rem,1.3125rem)/1.55 Ysabeau,Optima,Candara,sans-serif;font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased}
+img,video{display:block;width:100%}
+h1,h2,h3,p{margin:0}
+h1,h2{font-weight:270;letter-spacing:-.022em;line-height:1.02;text-wrap:balance}
+h1{font-size:clamp(2.75rem,5.6vw,6.25rem)}
+h2{font-size:clamp(2.375rem,4.9vw,5.25rem)}
+h3{font-weight:340;font-size:clamp(1.5rem,2vw,2rem);line-height:1.15;letter-spacing:-.01em}
+p{max-width:36em;text-wrap:pretty}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:left}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+[id]{scroll-margin-top:var(--bar)}
+.wrap{padding-inline:max(var(--pad),env(safe-area-inset-left)) max(var(--pad),env(safe-area-inset-right))}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:54px;padding:.55em 1.7em;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:500;border-radius:27px 27px 0 0;transition:border-radius .5s cubic-bezier(.2,.7,.2,1)}
+.btn:hover{border-radius:27px}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 1px currentColor}
+.btn[disabled]{opacity:.6}
+.skip{position:absolute;left:-999px;z-index:30;background:var(--surface);color:var(--ink);padding:12px 20px}.skip:focus{left:12px;top:12px}
+.demo{background:var(--dark);color:var(--on-dark);font-size:1rem;line-height:1.35;padding-block:9px;text-align:center}.demo p{max-width:none}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;height:var(--bar);margin-bottom:calc(var(--bar)*-1);display:flex;align-items:center;gap:clamp(20px,2.6vw,44px);transition:background .4s}
+.top.solid{background:var(--bg)}
+.brand{margin-right:auto;font-size:1.75rem;font-weight:330;letter-spacing:-.01em;text-decoration:none;line-height:1}
+.brand img{height:36px;width:auto}
+.top nav{display:flex;gap:clamp(18px,2.2vw,38px)}
+.top nav a{text-decoration:none;padding:.5em 0;background:linear-gradient(currentColor,currentColor) 0 78%/0 1px no-repeat;transition:background-size .35s}
+.top nav a:hover{background-size:100% 1px}
+.top .btn{min-height:46px;padding:.3em 1.3em;border-radius:23px 23px 0 0}.top .btn:hover{border-radius:23px}
+#menu,.top nav .small{display:none}
+.on-art{color:#242124}.top.solid.on-art{color:inherit}
+
+/* hero */
+#home{height:440vh;height:440svh;position:relative}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#b9aba1;color:#242124}
+.stage video,.stage picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stage video{transition:opacity .5s}
+.lines{position:absolute;inset:0;padding-top:calc(var(--bar) + clamp(28px,9vh,120px))}
+.beat{position:absolute;max-width:min(46vw,10.5em);font-size:clamp(2.75rem,5.6vw,6.25rem)}
+.beat h1,.beat .big{font-size:1em;font-weight:270;letter-spacing:-.022em;line-height:1.02;text-wrap:balance}
+.beat p:not(.big){font-size:clamp(1.125rem,1.45vw,1.5rem);margin-top:1.1em;max-width:23em;line-height:1.4;font-weight:470}
+.beat .btn{font-size:clamp(1.0625rem,1.2vw,1.25rem);margin-top:1.7em}
+.dial{position:absolute;left:var(--pad);bottom:clamp(58px,8vh,76px);display:flex;align-items:flex-end;gap:16px;padding:14px 10px 14px 20px;background:#f3efec;border-radius:36px 36px 0 0;font-size:1.25rem;font-weight:500;line-height:1}
+.dial svg{width:32px;height:46px;overflow:visible}.dial path{fill:none;stroke:currentColor;stroke-width:2}.dial circle{fill:currentColor;r:6.5px}
+.dial span{min-width:5em;font-variant-numeric:lining-nums tabular-nums;padding-bottom:1px}
+.still #home{height:auto}.still .stage{position:relative}.still .beat:not(:first-child),.still .dial{display:none}
+
+/* projects */
+#projects{padding-top:var(--gap)}
+.head{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:24px 40px;align-items:end;margin-bottom:clamp(40px,5vw,80px)}
+.head p{padding-bottom:.35em;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(44px,5vw,84px) clamp(16px,2vw,32px)}
+.item{display:block;width:100%;grid-column:span 7}
+.item.full{grid-column:1/-1}.item.tall{grid-column:span 5}
+.item .pic{overflow:hidden;height:clamp(340px,45vw,800px);background:var(--line)}
+.item.full .pic{height:clamp(340px,54vw,960px)}
+.item img{height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.item:hover img{transform:scale(1.035)}
+.cap{display:grid;grid-template-columns:1fr auto;gap:2px 20px;padding-top:16px;align-items:baseline}
+.cap span{color:var(--muted)}.cap .tag{text-align:right}
+
+/* project window */
+dialog{border:0;padding:0;color:var(--ink);background:var(--bg)}
+dialog::backdrop{background:rgb(20 16 18/.72)}
+#show{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;overflow:auto}
+#show[open]{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,30vw)}
+#show img{height:100vh;height:100dvh;object-fit:cover;position:sticky;top:0}
+.info{padding:calc(var(--bar) + 40px) var(--pad) 32px;display:flex;flex-direction:column;gap:24px}
+.info h2{font-size:clamp(2.25rem,3.4vw,3.5rem)}
+.info ul{list-style:none;margin:0;padding:0;color:var(--muted)}
+.info .tag{margin-top:auto;color:var(--muted)}
+.steps{display:flex;gap:28px}.steps button,.x{min-height:44px;text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px}
+.x{position:fixed;top:14px;right:var(--pad);z-index:2}
+
+/* before and after */
+#compare{margin-top:var(--gap);background:var(--dark);color:var(--on-dark);padding-block:clamp(72px,9vw,144px) 0}
+#compare .head p{color:inherit}
+.ba{position:relative;height:min(62.5vw,88vh);min-height:420px;overflow:hidden;touch-action:pan-y;cursor:ew-resize;--p:50%;user-select:none;-webkit-user-select:none}
+.ba img{position:absolute;inset:0;height:100%;object-fit:cover;pointer-events:none}
+.ba .b{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ba i{position:absolute;top:0;bottom:0;left:var(--p);width:1px;background:#fff;pointer-events:none}
+.ba i::after{content:"";position:absolute;bottom:clamp(28px,7vh,72px);left:-29px;width:58px;height:76px;border-radius:29px 29px 0 0;background:#f8f3f1 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 58 76' fill='none' stroke='%23242124' stroke-width='1.6'%3E%3Cpath d='M23 33l-7 7 7 7M35 33l7 7-7 7'/%3E%3C/svg%3E")}
+.ba input{position:absolute;inset:auto 0 0;width:100%;height:44px;margin:0;opacity:0;pointer-events:none}
+.ba:has(input:focus-visible){outline:3px solid #fff;outline-offset:-6px}
+.ba b{position:absolute;top:20px;font-weight:500;background:#242124;color:#f8f3f1;padding:.25em .9em;border-radius:1em 1em 0 0;pointer-events:none;transition:opacity .25s}.ba b:nth-of-type(1){left:var(--pad)}.ba b:nth-of-type(2){right:var(--pad)}
+
+/* services */
+#services{padding-top:var(--gap);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,7vw,128px);align-items:start}
+#services img{border-radius:50vw 50vw 0 0;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%}
+#services h2{margin-bottom:clamp(28px,4vw,64px)}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:clamp(18px,1.9vw,28px) 0}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:18px;height:18px;background:linear-gradient(currentColor,currentColor) 50%/18px 1.5px no-repeat,linear-gradient(currentColor,currentColor) 50%/1.5px 18px no-repeat;transition:transform .35s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 40px 28px 0;color:var(--muted)}
+
+/* studio: the arch opens as you arrive */
+#studio{margin-top:var(--gap);height:210vh;height:210svh;position:relative}
+.arch{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.arch img{height:100%;object-fit:cover;clip-path:inset(calc(18% * (1 - var(--o,1))) calc(36% * (1 - var(--o,1))) 0 calc(36% * (1 - var(--o,1))) round calc(50vw * (1 - var(--o,1))) calc(50vw * (1 - var(--o,1))) 0 0)}
+.arch div{position:absolute;right:var(--pad);top:50%;transform:translateY(-54%);width:min(39vw,640px);color:#242124;opacity:var(--t,1)}
+.arch h2{font-size:clamp(2.125rem,3.7vw,4rem);margin-bottom:.6em}
+.still #studio{height:auto}.still .arch{position:relative}
+
+/* booking */
+#booking{padding-block:var(--gap);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,7vw,128px);align-items:start}
+.side{position:sticky;top:calc(var(--bar) + 32px);display:grid;gap:28px;justify-items:start}
+.side dl{margin:0;display:grid;gap:14px}.side dt{color:var(--muted)}.side dd{margin:0}
+form{background:var(--surface);padding:clamp(24px,3.6vw,60px);display:grid;grid-template-columns:1fr 1fr;gap:26px 28px}
+form>*{min-width:0}form .wide{grid-column:1/-1}
+label{display:block;font-weight:500;margin-bottom:6px}
+label small{font-size:1em;font-weight:420;color:var(--muted)}
+form input,form select,form textarea{width:100%;min-height:52px;padding:10px 14px;border:1px solid var(--muted);border-radius:0;background:var(--bg);-webkit-appearance:none;appearance:none;font-size:max(1.0625rem,16px)}
+form input[type=date]{text-align:left}
+form select{background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%23857b78' stroke-width='1.8'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") right 14px center/12px no-repeat;padding-right:36px}
+form textarea{min-height:120px;resize:vertical;display:block}
+.trap{position:absolute;left:-9999px}
+.tagline{background:var(--dark);color:var(--on-dark);padding:10px 16px;max-width:none}
+.err,.bad{color:#9b2414}
+.err{margin-top:6px}
+#msg:empty{display:none}#msg{border-left:2px solid currentColor;padding-left:16px}
+
+/* whatsapp */
+#wa{max-width:min(92vw,520px);padding:32px;margin:auto}
+#wa[open]{display:grid;gap:18px}
+#wa h2{font-size:2rem}#wa blockquote{margin:0;background:var(--surface);padding:18px 20px;border-radius:20px 20px 20px 0}
+.float{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:15;width:58px;height:70px;padding-top:4px;border-radius:29px 29px 0 0;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;transition:transform .45s cubic-bezier(.2,.7,.2,1),visibility .45s}
+.float svg{width:26px}.float.hide{transform:translateY(100px);visibility:hidden}
+
+footer{background:var(--dark);color:var(--on-dark);padding-block:clamp(56px,7vw,112px) 32px}
+.cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+.cols ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.cols a{text-decoration:none}.cols a:hover{text-decoration:underline}
+#giant{font-weight:230;letter-spacing:-.035em;line-height:1.05;white-space:nowrap;margin-top:clamp(40px,7vw,110px);padding-bottom:.16em;font-size:20vw}
+.note{margin-top:28px;max-width:62em;font-size:1.0625rem}
+
+@media(max-width:1080px){
+ #menu{display:block;min-height:44px;padding-inline:4px}
+ .top nav{display:none;position:absolute;inset:100% 0 auto;background:var(--bg);color:var(--ink);padding:12px var(--pad) 32px;flex-direction:column;gap:0;font-size:1.75rem;font-weight:320}
+ .top nav a{padding:.45em 0}
+ .top.open{background:var(--bg);color:var(--ink)}.top.open nav{display:flex}
+}
+@media(max-width:860px){
+ :root{--bar:64px}
+ .top .btn{display:none}.top nav .small{display:block}
+ .head,#services,#booking,.cols{grid-template-columns:minmax(0,1fr)}
+ .grid{grid-template-columns:minmax(0,1fr)}.item,.item.full,.item.tall{grid-column:auto}
+ .item .pic,.item.full .pic{height:auto;aspect-ratio:4/3}.item.tall .pic{aspect-ratio:4/5}
+ #services figure{order:2;padding-inline:8vw}
+ .side{position:static}
+ #show[open]{display:block}#show img{position:static;height:52vh}.info{padding-top:28px;min-height:48vh}.x{background:var(--bg);padding:0 14px;top:10px;right:10px}
+ .ba{height:auto;min-height:0;aspect-ratio:4/5}
+ #studio{height:auto}.arch{position:static;height:auto}.arch img{clip-path:none;border-radius:50vw 50vw 0 0;height:auto;aspect-ratio:4/5;width:calc(100% - 2*var(--pad));margin:0 auto 32px;object-position:30% 50%}
+ .arch div{position:static;transform:none;width:auto;padding-inline:var(--pad);color:inherit;opacity:1}
+}
+@media(max-aspect-ratio:4/5){
+ .stage::after{content:"";position:absolute;inset:38% 0 0;background:linear-gradient(transparent,rgb(26 18 18/.62) 46%,rgb(26 18 18/.8))}
+ .lines{z-index:1;color:#fff;padding:0}
+ .beat{max-width:none;inset:auto var(--pad) clamp(150px,20vh,190px);font-size:clamp(2.75rem,11.4vw,5.5rem)}
+ .beat p:not(.big){font-size:clamp(1.125rem,2.6vw,1.625rem);font-weight:430}
+ .stage .btn{background:#f8f3f1;color:#242124}
+ .dial{z-index:1;color:#fff;bottom:74px;background:none;padding:0}
+}
+@media(max-aspect-ratio:4/5) and (max-height:740px){.stage::after{inset:30% 0 0;background:linear-gradient(transparent,rgb(26 18 18/.6) 36%,rgb(26 18 18/.8))}.beat{bottom:130px}}
+@media(max-aspect-ratio:4/5) and (max-height:650px){.stage::after{inset:16% 0 0}}
+@media(max-height:560px) and (min-aspect-ratio:4/5){.dial{display:none}.top{background:var(--bg);color:inherit}.beat{font-size:2.5rem}.beat p:not(.big){margin-top:.6em}.beat .btn{margin-top:1em;min-height:46px}.lines{padding-top:calc(var(--bar) + 20px)}}
+@media(max-width:520px){form{grid-template-columns:minmax(0,1fr);margin-inline:calc(var(--pad)*-1)}.cap{grid-template-columns:1fr}.cap .tag{text-align:left;order:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="demo wrap"><p>Demo website. Sangtaaq is a fictional studio and every project here is a sample.</p></div>
+<header class="top wrap on-art" id="top">
+  <a class="brand" href="#home">Sangtaaq</a>
+  <nav id="nav" aria-label="Main"><a href="#projects">Projects</a><a href="#compare">Before and after</a><a href="#services">Services</a><a href="#studio">Studio</a><a class="small" href="#booking">Book a consultation</a></nav>
+  <a class="btn" href="#booking">Book a consultation</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+<main id="main">
+<section id="home">
+  <div class="stage">
+    <picture><source media="(max-aspect-ratio:4/5)" srcset="assets/day-tall.webp" width="720" height="1280"><img src="assets/day.webp" width="1600" height="900" alt="A pale living room at sunrise with an arched wall niche, two aubergine velvet chairs and a curved cream sofa" fetchpriority="high"></picture>
+    <video id="film" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <div class="lines wrap">
+      <div class="beat" data-in="0" data-out=".27"><h1>Rooms that know what time it is.</h1><p>Architecture and interiors for Hyderabad homes, planned around the path of the sun.</p><a class="btn" href="#projects">See the projects</a></div>
+      <div class="beat" data-in=".40" data-out=".66"><p class="big">By noon, the light has left the wall.</p></div>
+      <div class="beat" data-in=".86" data-out="2"><p class="big">After dark, the walls take over.</p></div>
+    </div>
+    <div class="dial" aria-hidden="true"><svg viewBox="0 0 52 74"><path id="sunpath" d="M1 74V26a25 25 0 0 1 50 0V74"/><circle id="sun" r="5" cx="1" cy="70"/></svg><span id="clock"></span></div>
+  </div>
+</section>
+
+<section id="projects" class="wrap">
+  <div class="head"><h2>Five homes, drawn from the ground up</h2><p>Open a project to see how it was planned.</p></div>
+  <div class="grid">
+    <button class="item full" data-i="0" aria-haspopup="dialog">
+      <div class="pic"><img src="assets/house.webp" srcset="assets/house-small.webp 900w, assets/house.webp 1800w" sizes="96vw" alt="A two-storey villa at dusk with three lit arches above a long pool, set between granite boulders" loading="lazy" decoding="async"></div>
+      <div class="cap"><h3>Boulder House</h3><span class="tag">Sample project</span><span>New villa, Shamirpet</span></div>
+    </button>
+    <button class="item tall" data-i="1" aria-haspopup="dialog">
+      <div class="pic"><img src="assets/niche.webp" srcset="assets/niche-small.webp 900w, assets/niche.webp 1800w" sizes="(max-width:860px) 100vw, 60vw" alt="White vases and a small copper urn in an arched niche, lit by early sun" loading="lazy" decoding="async"></div>
+      <div class="cap"><h3>Niche Room</h3><span class="tag">Sample project</span><span>Living room, Jubilee Hills</span></div>
+    </button>
+    <button class="item wide" data-i="2" aria-haspopup="dialog">
+      <div class="pic"><img src="assets/dining.webp" srcset="assets/dining-small.webp 900w, assets/dining.webp 1800w" sizes="(max-width:860px) 100vw, 58vw" alt="A stone dining table with six aubergine chairs facing a wide window and granite boulders" loading="lazy" decoding="async"></div>
+      <div class="cap"><h3>Long Table</h3><span class="tag">Sample project</span><span>Dining pavilion, Banjara Hills</span></div>
+    </button>
+    <button class="item wide" data-i="3" aria-haspopup="dialog">
+      <div class="pic"><img src="assets/study.webp" srcset="assets/study-small.webp 900w, assets/study.webp 1800w" sizes="(max-width:860px) 100vw, 58vw" alt="A walnut library wall filled with books behind a stone desk and a leather lounge chair" loading="lazy" decoding="async"></div>
+      <div class="cap"><h3>Reading Room</h3><span class="tag">Sample project</span><span>Home library, Banjara Hills</span></div>
+    </button>
+    <button class="item tall" data-i="4" aria-haspopup="dialog">
+      <div class="pic"><img src="assets/bed.webp" srcset="assets/bed-small.webp 900w, assets/bed.webp 1800w" sizes="(max-width:860px) 100vw, 60vw" alt="A low walnut bed in front of a wide glowing arch, with two globe lights and a small tree" loading="lazy" decoding="async"></div>
+      <div class="cap"><h3>Quiet Floor</h3><span class="tag">Sample project</span><span>Bedroom suite, Kokapet</span></div>
+    </button>
+    
+  </div>
+</section>
+
+
+<section id="compare">
+  <div class="head wrap"><h2>The same room, eleven months apart</h2><p>Drag across the picture. The openings and the arch stayed where they were. Everything else was made for the room.<br>Sample project</p></div>
+  <div class="ba" id="ba">
+    <img src="assets/after.webp" srcset="assets/after-small.webp 900w, assets/after.webp 1800w" sizes="(max-width:860px) 160vw, 100vw" alt="The finished living room with pale plaster, stone floor, curved sofa and velvet chairs" loading="lazy" decoding="async">
+    <img class="b" src="assets/before.webp" srcset="assets/before-small.webp 900w, assets/before.webp 1800w" sizes="(max-width:860px) 160vw, 100vw" alt="The living room as a bare stone and concrete shell" loading="lazy" decoding="async">
+    <b>Before</b><b>After</b><i></i>
+    <input id="bar" type="range" min="0" max="100" value="50" aria-label="Move between before and after">
+  </div>
+</section>
+
+
+<section id="services" class="wrap">
+  <figure style="margin:0"><img src="assets/chairs.webp" srcset="assets/chairs-small.webp 720w, assets/chairs.webp 1200w" sizes="(max-width:860px) 80vw, 40vw" alt="Two aubergine velvet barrel chairs beside a slatted walnut cabinet in morning light" loading="lazy" decoding="async"></figure>
+  <div><h2>What we take on</h2>
+  <details name="services" open><summary><h3>Architecture</h3></summary><p>New villas and major extensions, from the first site visit to approved drawings. We start with the sun, the wind and the stone already on your land.</p></details>
+  <details name="services"><summary><h3>Interior design</h3></summary><p>Complete interiors for villas, apartments and penthouses: layouts, materials, lighting, kitchens and wardrobes, with every choice shown to you in 3D before it is ordered.</p></details>
+  <details name="services"><summary><h3>Furniture and lighting</h3></summary><p>Pieces drawn for your rooms and made in local workshops, along with art, fabrics and fittings chosen to sit beside them.</p></details>
+  <details name="services"><summary><h3>Turnkey delivery</h3></summary><p>One team runs the site, the budget and the schedule. You get a weekly photo report and a single person to call.</p></details>
+  </div>
+</section>
+
+
+<section id="studio"><div class="arch" id="arch">
+  <img src="assets/arcade.webp" srcset="assets/arcade-small.webp 900w, assets/arcade.webp 1800w" sizes="(max-width:860px) 130vw, 100vw" alt="A long white arcade with sunlight falling through arches onto a stone floor" loading="lazy" decoding="async">
+  <div><h2>A taaq is a small arch cut into a thick wall.</h2><p>Old Hyderabad homes kept lamps and books in them. We like what the word stands for: something useful, made beautiful by the light that falls on it. Sangtaaq is a small studio, so the person who draws your home is the person who walks the site.</p></div>
+</div></section>
+
+
+<section id="booking" class="wrap">
+  <div class="side"><h2>Tell us about your home</h2><p>The first consultation is an hour, at our studio or on your site. Bring a floor plan if you have one.</p>
+    <button class="btn line wa">Chat on WhatsApp</button>
+    <dl><div><dt>Studio</dt><dd>Road No. 00, Jubilee Hills, Hyderabad</dd></div><div><dt>Open</dt><dd>Monday to Saturday, 10 am to 7 pm</dd></div></dl>
+  </div>
+  <form id="form" method="post" novalidate name="consultation">
+    <p class="tagline wide">Demo form. Nothing you type is sent.</p>
+    
+    <div><label for="n">Name</label><input id="n" name="name" autocomplete="name" required></div>
+    <div><label for="t">Phone</label><input id="t" name="phone" type="tel" inputmode="tel" autocomplete="tel" required pattern="[+0-9][0-9 \-]{7,16}"></div>
+    <div class="wide"><label for="e">Email <small>(optional)</small></label><input id="e" name="email" type="email" autocomplete="email"></div>
+    <div><label for="h">Type of home</label><select id="h" name="home"><option>Villa</option><option>Apartment or penthouse</option><option>Farmhouse</option><option>Office or showroom</option><option>Something else</option></select></div>
+    <div><label for="a">Area <small>(optional)</small></label><input id="a" name="area" autocomplete="address-level2"></div>
+    <div><label for="d">Preferred day</label><input id="d" name="day" type="date" required></div>
+    <div><label for="w">Time</label><select id="w" name="time"><option>Morning, 10 to 1</option><option>Afternoon, 1 to 4</option><option>Evening, 4 to 7</option></select></div>
+    <div class="wide"><label for="m">About the project <small>(optional)</small></label><textarea id="m" name="message"></textarea></div>
+    <div class="trap" aria-hidden="true"><label for="z">Leave this empty</label><input id="z" name="website" tabindex="-1" autocomplete="off"></div>
+    <div class="wide"><button class="btn" id="send">Request a consultation</button></div>
+    
+    <p class="wide" id="msg" role="status"></p>
+  </form>
+</section>
+
+</main>
+<footer class="wrap">
+  <div class="cols">
+    <p>Sangtaaq designs houses and interiors in Hyderabad around light, stone and lime plaster. See the projects and book a consultation.</p>
+    <ul><li><a href="#projects">Projects</a></li><li><a href="#services">Services</a></li><li><a href="#studio">Studio</a></li></ul>
+    <ul><li>Road No. 00, Jubilee Hills, Hyderabad</li></ul>
+  </div>
+  <div id="giant" aria-hidden="true"><span>Sangtaaq</span></div>
+  <p class="note">Sangtaaq is an invented studio made to show this website design. The projects, places and sizes described are samples, and the pictures are computer-generated rooms, not finished homes.</p>
+</footer>
+<button class="float hide wa" id="float" aria-label="Chat on WhatsApp"><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 23l1.6-5.2A10.2 10.2 0 1 1 8.4 21.500z" stroke-linejoin="round"/><path d="M8.500 11h9M8.500 15h6" stroke-linecap="round"/></svg></button>
+<dialog id="show" aria-labelledby="sn"><img id="si" alt=""><div class="info"><h2 id="sn"></h2><ul id="sf"></ul><p id="sd"></p><p class="tag">Sample project</p><div class="steps"><button id="sp">Previous</button><button id="sx">Next</button></div></div><button class="x">Close</button></dialog>
+<dialog id="wa" aria-labelledby="wt"><h2 id="wt">WhatsApp opens here on a live site</h2><p>This demo has no phone number, so nothing will be sent. Your visitor would see this message ready to send:</p><blockquote>Hello Sangtaaq, I would like to talk about a home in Hyderabad.</blockquote><button class="btn close" style="justify-self:start">Close</button></dialog>
+<script type="application/json" id="cfg">{"hero":{"film":"assets/day.mp4","tall":"assets/day-tall.mp4","from":400,"to":1200},"projects":[{"name":"Boulder House","text":"The boulders were on the land first, so the plan steps around them. The ground floor opens to the pool on one side, and the bedrooms sit behind three deep arches that keep out the afternoon sun.","src":"assets/house.webp","alt":"A two-storey villa at dusk with three lit arches above a long pool, set between granite boulders","facts":["New villa","Shamirpet","6,200 sq ft"]},{"name":"Niche Room","text":"One curved niche does the work of a feature wall. It is finished in polished lime plaster, lit from its own sill, and lined up so that early sun reaches it before anything else in the room.","src":"assets/niche.webp","alt":"White vases and a small copper urn in an arched niche, lit by early sun","facts":["Living room","Jubilee Hills","940 sq ft"]},{"name":"Long Table","text":"A stone table for ten, set parallel to a seven-metre opening. The glass slides away completely, and the roof runs far enough past it to keep monsoon rain off the floor.","src":"assets/dining.webp","alt":"A stone dining table with six aubergine chairs facing a wide window and granite boulders","facts":["Dining pavilion","Banjara Hills","720 sq ft"]},{"name":"Reading Room","text":"Smoked walnut shelving covers one whole wall, with lights hidden under each shelf. The desk faces the garden and the lounge chair faces the books.","src":"assets/study.webp","alt":"A walnut library wall filled with books behind a stone desk and a leather lounge chair","facts":["Home library","Banjara Hills","410 sq ft"]},{"name":"Quiet Floor","text":"A top-floor suite planned for sleep. The arch behind the bed gives most of the light, and it dims from the bedside.","src":"assets/bed.webp","alt":"A low walnut bed in front of a wide glowing arch, with two globe lights and a small tree","facts":["Bedroom suite","Kokapet","860 sq ft"]}],"form":{"mode":"demo","endpoint":"","email":"","wa":"","hello":"Hello Sangtaaq, I would like to talk about a home in Hyderabad.","demo":"This is a demo, so nothing was sent. On a live site, the studio would now have your request.","ok":"Thank you. We have your request and will call to confirm a time.","bad":"Your request didn’t go through. Check your connection and try again, or call us."}}</script>
+<script>
+(function(){
+const $=i=>document.getElementById(i), C=JSON.parse($('cfg').textContent), root=document.documentElement;
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v)), all=s=>[...document.querySelectorAll(s)];
+
+/* ---------- Hero film: scroll moves the sun ---------- */
+const film=$('film'), home=$('home'), lines=all('.beat'), top=$('top'), float=$('float'), studio=$('studio'), arch=$('arch'), net=navigator.connection||{};
+let still=matchMedia('(prefers-reduced-motion:reduce)').matches||net.saveData||/2g/.test(net.effectiveType||'')||!C.hero.film, ready=false;
+const stop=()=>{still=true;root.classList.add('still');film.remove()};
+if(still)stop();
+else{
+  film.style.opacity=0;
+  film.addEventListener('loadeddata',()=>{ready=true;film.style.opacity=1},{once:true});
+  const load=()=>{
+    const src=matchMedia('(max-aspect-ratio:4/5)').matches&&C.hero.tall||C.hero.film;
+    film.preload='auto';
+    /* A local copy makes scrubbing instant. Opened straight from disk, the browser reads the file instead. */
+    (location.protocol==='file:'?Promise.reject():fetch(src).then(r=>r.ok?r.blob():Promise.reject()))
+      .then(b=>film.src=URL.createObjectURL(b.type==='video/mp4'?b:new Blob([b],{type:'video/mp4'})))
+      .catch(()=>{film.addEventListener('error',stop,{once:true});film.src=src});
+  };
+  document.readyState==='complete'?load():addEventListener('load',load,{once:true});
+  /* iPhones only paint a new frame after the video has been played once */
+  addEventListener('touchstart',()=>{const p=film.play();if(p)p.then(()=>film.pause()).catch(()=>{})},{once:true,passive:true});
+}
+const path=$('sunpath'), sun=$('sun'), clock=$('clock'), len=path.getTotalLength();
+let last=0,cur=0,lastY=-1,lastH=0,lastT='';
+function dial(p){
+  const m=Math.round((C.hero.from+(C.hero.to-C.hero.from)*p)/5)*5, h=Math.floor(m/60), s=(h%12||12)+':'+String(m%60).padStart(2,'0')+(h<12?' am':' pm');
+  if(s!==lastT)clock.textContent=lastT=s;
+  const q=path.getPointAtLength(len*(.04+.92*p));sun.setAttribute('cx',q.x);sun.setAttribute('cy',q.y);
+}
+dial(0);
+function frame(now){
+  requestAnimationFrame(frame);
+  const dt=Math.min(now-last,50);last=now;
+  const vh=innerHeight, y=scrollY, H=home.offsetHeight, start=home.offsetTop, p=clamp((y-start)/(H-vh||1),0,1);
+  if(y===lastY&&H===lastH&&Math.abs(p-cur)<.0003&&!(ready&&film.seeking)&&(!ready||Math.abs(film.currentTime-cur*(film.duration-.05))<.012))return;
+  lastY=y;lastH=H;
+  const past=y>start+H-80;
+  top.classList.toggle('solid',past); if(float)float.classList.toggle('hide',y<start+H-vh*.5);
+  if(arch&&!still&&innerWidth>860){
+    const r=studio.getBoundingClientRect(), o=clamp((vh*.75-r.top)/(vh*1.25),0,1), e=o*o*(3-2*o);
+    arch.style.setProperty('--o',e.toFixed(4));arch.style.setProperty('--t',clamp((o-.8)/.2,0,1).toFixed(3));
+  }
+  if(still||y>=start+H){cur=p;return}
+  /* same glide on 60 and 120 Hz screens */
+  cur+=(p-cur)*(1-Math.exp(-dt/110)); if(Math.abs(p-cur)<.0003)cur=p;
+  if(ready&&!film.seeking){const t=cur*(film.duration-.05);if(Math.abs(film.currentTime-t)>.01)film.currentTime=t}
+  dial(cur);
+  lines.forEach(el=>{
+    const i=+el.dataset.in,o=+el.dataset.out,v=i===0?clamp((o-p)/.06,0,1):Math.min(clamp((p-i)/.06,0,1),clamp((o-p)/.06,0,1));
+    if(el._v!==v){el._v=v;el.style.opacity=v;el.style.visibility=v>0?'visible':'hidden'}
+  });
+}
+requestAnimationFrame(frame);
+
+/* ---------- Menu ---------- */
+const menu=$('menu'), toggle=o=>{top.classList.toggle('open',o);menu.setAttribute('aria-expanded',o);menu.textContent=o?'Close':'Menu'};
+menu.addEventListener('click',()=>toggle(!top.classList.contains('open')));
+$('nav').addEventListener('click',()=>toggle(false));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&top.classList.contains('open')){toggle(false);menu.focus()}});
+
+/* Footer name always fits, whatever its length */
+const giant=$('giant'), word=giant.firstElementChild;
+const fitName=()=>{const cs=getComputedStyle(giant.parentElement),room=root.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);giant.style.fontSize='100px';giant.style.fontSize=Math.min(room/word.getBoundingClientRect().width*99,root.clientWidth*.3)+'px'};
+document.fonts.ready.then(fitName);addEventListener('resize',fitName);
+
+/* ---------- Windows (projects, WhatsApp demo) ---------- */
+const open=d=>{d.showModal();root.style.overflow='hidden'};
+all('dialog').forEach(d=>{
+  d.addEventListener('close',()=>root.style.overflow='');
+  d.addEventListener('click',e=>{if(e.target===d||e.target.matches('.x,.close'))d.close()});
+});
+all('.wa').forEach(b=>b.addEventListener('click',()=>open($('wa'))));
+if($('show')){
+  let at=0;const n=C.projects.length;
+  const fill=i=>{at=(i+n)%n;const p=C.projects[at];$('si').src=p.src;$('si').alt=p.alt;$('sn').textContent=p.name;$('sd').textContent=p.text;
+    $('sf').replaceChildren(...p.facts.map(f=>{const li=document.createElement('li');li.textContent=f;return li}));$('show').scrollTop=0};
+  all('.item').forEach(b=>b.addEventListener('click',()=>{fill(+b.dataset.i);open($('show'))}));
+  $('sp').onclick=()=>fill(at-1);$('sx').onclick=()=>fill(at+1);
+  $('show').addEventListener('keydown',e=>{if(e.key==='ArrowLeft')fill(at-1);if(e.key==='ArrowRight')fill(at+1)});
+}
+
+/* ---------- Before and after ---------- */
+const ba=$('ba');
+if(ba){
+  const bar=$('bar'),tags=ba.querySelectorAll('b'),set=v=>{ba.style.setProperty('--p',v+'%');tags[0].style.opacity=v<14?0:1;tags[1].style.opacity=v>86?0:1};
+  const move=e=>{const r=ba.getBoundingClientRect(),v=clamp((e.clientX-r.left)/r.width*100,0,100);bar.value=v;set(v)};
+  ba.addEventListener('pointerdown',e=>{if(e.button)return;ba.setPointerCapture(e.pointerId);move(e)});
+  ba.addEventListener('pointermove',e=>{if(ba.hasPointerCapture(e.pointerId))move(e)});
+  bar.addEventListener('input',()=>set(+bar.value));
+}
+
+/* ---------- Consultation form ----------
+   mode: demo (sends nothing) | endpoint (any form service or your own URL) | netlify | email | whatsapp */
+const form=$('form');
+if(form){
+  const day=new Date(Date.now()+864e5);day.setMinutes(day.getMinutes()-day.getTimezoneOffset());$('d').min=day.toISOString().slice(0,10);
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();let first=null;
+    [['n','Enter your name.'],['t','Enter a phone number, such as 90000 00000.'],['e','Enter an email address like name@example.com, or leave this empty.'],['d','Choose a day from tomorrow onwards.']].forEach(([id,t])=>{
+      const el=$(id),old=$(id+'x');if(old)old.remove();
+      const ok=el.checkValidity()&&(!el.required||el.value.trim());el.setAttribute('aria-invalid',!ok);
+      if(!ok){const p=document.createElement('p');p.className='err';p.id=id+'x';p.textContent=t;el.after(p);el.setAttribute('aria-describedby',p.id);first=first||el}
+      else el.removeAttribute('aria-describedby');
+    });
+    const msg=$('msg'),say=(t,bad)=>{msg.className='wide'+(bad?' bad':'');msg.textContent=t};
+    say('');if(first)return first.focus();
+    const F=C.form,data=new FormData(form);
+    if(data.get('website'))return say(F.ok); /* a bot filled the hidden field */
+    if(F.mode==='demo')return say(F.demo);
+    const body=[...data].filter(([k,v])=>v&&!/^(website|form-name)$/.test(k)).map(([k,v])=>k[0].toUpperCase()+k.slice(1)+': '+v).join('\n');
+    if(F.mode==='email'){location.href='mailto:'+F.email+'?subject='+encodeURIComponent('Consultation request')+'&body='+encodeURIComponent(body);return say('Your email app should open with the details filled in. Press send there to finish.')}
+    if(F.mode==='whatsapp'){open_('https://wa.me/'+F.wa+'?text='+encodeURIComponent(F.hello+'\n\n'+body));return say('WhatsApp should open with your details filled in. Press send there to finish.')}
+    const b=$('send');b.disabled=true;
+    try{
+      const r=F.mode==='netlify'
+        ?await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(data).toString()})
+        :await fetch(F.endpoint,{method:'POST',headers:{Accept:'application/json'},body:data});
+      if(!r.ok)throw 0; form.reset();say(F.ok);
+    }catch(x){say(F.bad,true)}
+    b.disabled=false;
+  });
+}
+function open_(u){const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';a.click()}
+})();
+</script>
+</body>
+</html>
